@@ -1,6 +1,8 @@
 # Lagoon
 
-Color-blind friendly. Deep blue low down, through teal and sea green to lemon yellow at cruise.
+**Color-blind friendly**
+
+Deep blue low down, through teal and sea green to lemon yellow at cruise.
 
 [All swatches](../README.md)
 
