@@ -13,7 +13,7 @@ for (const box of document.querySelectorAll('.code')) {
   button.addEventListener('click', async () => {
     let message = 'Copied';
     try {
-      await navigator.clipboard.writeText(code.textContent);
+      await navigator.clipboard.writeText(code.dataset.copy);
     } catch {
       getSelection().selectAllChildren(code);
       message = 'Selected';
@@ -35,13 +35,16 @@ status.className = 'sr-only';
 status.setAttribute('role', 'status');
 document.body.append(status);
 
-// A screenshot that is not there yet should not be a link to an error page.
+// A screenshot that fails to load says so, and stops being a link to an error page.
 function drop(image) {
   const link = image.closest('.shot');
   link.removeAttribute('href');
   link.removeAttribute('aria-label');
   link.setAttribute('aria-hidden', 'true');
-  image.remove();
+  const note = document.createElement('span');
+  note.className = 'shot-missing';
+  note.textContent = 'Screenshot unavailable';
+  image.replaceWith(note);
 }
 for (const image of document.querySelectorAll('.shot img')) {
   if (image.complete && image.naturalWidth === 0) drop(image); // failed before this script ran
