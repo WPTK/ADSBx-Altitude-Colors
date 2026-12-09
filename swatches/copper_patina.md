@@ -1,6 +1,8 @@
 # Copper patina
 
-Color-blind friendly. Copper and amber near the ground, turning to green and bright aqua at cruise.
+**Color-blind friendly**
+
+Copper and amber near the ground, turning to green and bright aqua at cruise.
 
 [All swatches](../README.md)
 

@@ -1,6 +1,8 @@
 # Supercell sky
 
-Color-blind friendly. Blue near the ground, through teal and green to warm gold and pale peach at cruise.
+**Color-blind friendly**
+
+Blue near the ground, through teal and green to warm gold and pale peach at cruise.
 
 [All swatches](../README.md)
 
