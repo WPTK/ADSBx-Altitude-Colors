@@ -1,6 +1,6 @@
 # Garnet to blush
 
-Amber to brick to rose to pink to lavender.
+Bronze and burnt orange near the ground, through red and hot pink to pale lavender at cruise.
 
 [All swatches](../README.md)
 
@@ -8,23 +8,27 @@ Amber to brick to rose to pink to lavender.
 
 <img src="../images/swatches/garnet_to_blush.png" alt="Garnet to blush" width="720">
 
-[Download garnet_to_blush.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/garnet_to_blush.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAnGUAACi3WgAAZMlRNADI2lJpAWjgZqEB9N-I1wKA3q__AyDb1_8)
+[Download garnet_to_blush.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/garnet_to_blush.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAl282ABSqZxwAKLpfCABGzVYWAGTbTy0AyPNIZwFo_laoAfT6deoCOuyS_AKA3a_-AtDXxf8DINnW_g)
 
 ## Reverse
 
 <img src="../images/swatches/garnet_to_blush_reverse.png" alt="Garnet to blush reversed" width="720">
 
-[Download garnet_to_blush_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/garnet_to_blush_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA29f_ACjer_8AZN-I1wDI4GahAWjaUmkB9MlRNAKAt1oAAyCcZQA)
+[Download garnet_to_blush_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/garnet_to_blush_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA2db-ABTXxf8AKN2v_gBG7JL8AGT6deoAyP5WqAFo80hnAfTbTy0COs1WFgKAul8IAtCqZxwDIJdvNg)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#9c6500` | `#dbd7ff` |
-| 2,000 ft | `#b75a00` | `#deafff` |
-| 5,000 ft | `#c95134` | `#df88d7` |
-| 10,000 ft | `#da5269` | `#e066a1` |
-| 18,000 ft | `#e066a1` | `#da5269` |
-| 25,000 ft | `#df88d7` | `#c95134` |
-| 32,000 ft | `#deafff` | `#b75a00` |
-| 40,000 ft | `#dbd7ff` | `#9c6500` |
+| 0 ft | `#976f36` | `#d9d6fe` |
+| 1,000 ft | `#aa671c` | `#d7c5ff` |
+| 2,000 ft | `#ba5f08` | `#ddaffe` |
+| 3,500 ft | `#cd5616` | `#ec92fc` |
+| 5,000 ft | `#db4f2d` | `#fa75ea` |
+| 10,000 ft | `#f34867` | `#fe56a8` |
+| 18,000 ft | `#fe56a8` | `#f34867` |
+| 25,000 ft | `#fa75ea` | `#db4f2d` |
+| 28,500 ft | `#ec92fc` | `#cd5616` |
+| 32,000 ft | `#ddaffe` | `#ba5f08` |
+| 36,000 ft | `#d7c5ff` | `#aa671c` |
+| 40,000 ft | `#d9d6fe` | `#976f36` |

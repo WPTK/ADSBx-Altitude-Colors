@@ -1,6 +1,6 @@
 # Lagoon
 
-Blue to teal to green to pale yellow.
+Color-blind friendly. Deep blue low down, through teal and sea green to lemon yellow at cruise.
 
 [All swatches](../README.md)
 
@@ -8,23 +8,28 @@ Blue to teal to green to pale yellow.
 
 <img src="../images/swatches/lagoon.png" alt="Lagoon" width="720">
 
-[Download lagoon.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAUYXZACgAldoAZACixQDIALGzAWgAw50B9GPQiAKArdyEAyDi5Y0)
+[Download lagoon.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAALGq-ACgIgsEARgCQvABkC5q4AJYAqLQAyBCyrgEYO7ykAWhbxJsBrnfLkQH0ktKFAjqs2HgCgMTeaAMg8-ko)
 
 ## Reverse
 
 <img src="../images/swatches/lagoon_reverse.png" alt="Lagoon reversed" width="720">
 
-[Download lagoon_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA4uWNACit3IQAZGPQiADIAMOdAWgAsbMB9ACixQKAAJXaAyBRhdk)
+[Download lagoon_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA8-koACjE3mgARqzYeABkktKFAJZ3y5EAyFvEmwEYO7ykAWgQsq4BrgCotAH0C5q4AjoAkLwCgAiCwQMgLGq-)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#5185d9` | `#e2e58d` |
-| 2,000 ft | `#0095da` | `#addc84` |
-| 5,000 ft | `#00a2c5` | `#63d088` |
-| 10,000 ft | `#00b1b3` | `#00c39d` |
-| 18,000 ft | `#00c39d` | `#00b1b3` |
-| 25,000 ft | `#63d088` | `#00a2c5` |
-| 32,000 ft | `#addc84` | `#0095da` |
-| 40,000 ft | `#e2e58d` | `#5185d9` |
+| 0 ft | `#2c6abe` | `#f3e928` |
+| 2,000 ft | `#0882c1` | `#c4de68` |
+| 3,500 ft | `#0090bc` | `#acd878` |
+| 5,000 ft | `#0b9ab8` | `#92d285` |
+| 7,500 ft | `#00a8b4` | `#77cb91` |
+| 10,000 ft | `#10b2ae` | `#5bc49b` |
+| 14,000 ft | `#3bbca4` | `#3bbca4` |
+| 18,000 ft | `#5bc49b` | `#10b2ae` |
+| 21,500 ft | `#77cb91` | `#00a8b4` |
+| 25,000 ft | `#92d285` | `#0b9ab8` |
+| 28,500 ft | `#acd878` | `#0090bc` |
+| 32,000 ft | `#c4de68` | `#0882c1` |
+| 40,000 ft | `#f3e928` | `#2c6abe` |

@@ -1,6 +1,6 @@
 # Brick to mint
 
-Brick red to orange to olive to green to mint.
+Brick red near the ground, through orange and mustard to lime and mint at cruise.
 
 [All swatches](../README.md)
 
@@ -8,23 +8,29 @@ Brick red to orange to olive to green to mint.
 
 <img src="../images/swatches/brick_to_mint.png" alt="Brick to mint" width="720">
 
-[Download brick_to_mint.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAv1JXACjHWjEAZMdnAADIv4EAAWi1nQAB9KW9SAKAm9yNAyCa9cU)
+[Download brick_to_mint.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAvlRqABTLT1MAKNJQOwBG0lwgAGTPaQgAlsl6AADIxIcKAWi6pA0BrrKzDgH0o8QvAjqT02ICgIrgjALQiuuxAyCY89A)
 
 ## Reverse
 
 <img src="../images/swatches/brick_to_mint_reverse.png" alt="Brick to mint reversed" width="720">
 
-[Download brick_to_mint_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAmvXFACib3I0AZKW9SADItZ0AAWi_gQAB9MdnAAKAx1oxAyC_Ulc)
+[Download brick_to_mint_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAmPPQABSK67EAKIrgjABGk9NiAGSjxC8AlrKzDgDIuqQNAWjEhwoBrsl6AAH0z2kIAjrSXCACgNJQOwLQy09TAyC-VGo)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#bf5257` | `#9af5c5` |
-| 2,000 ft | `#c75a31` | `#9bdc8d` |
-| 5,000 ft | `#c76700` | `#a5bd48` |
-| 10,000 ft | `#bf8100` | `#b59d00` |
-| 18,000 ft | `#b59d00` | `#bf8100` |
-| 25,000 ft | `#a5bd48` | `#c76700` |
-| 32,000 ft | `#9bdc8d` | `#c75a31` |
-| 40,000 ft | `#9af5c5` | `#bf5257` |
+| 0 ft | `#be546a` | `#98f3d0` |
+| 1,000 ft | `#cb4f53` | `#8aebb1` |
+| 2,000 ft | `#d2503b` | `#8ae08c` |
+| 3,500 ft | `#d25c20` | `#93d362` |
+| 5,000 ft | `#cf6908` | `#a3c42f` |
+| 7,500 ft | `#c97a00` | `#b2b30e` |
+| 10,000 ft | `#c4870a` | `#baa40d` |
+| 18,000 ft | `#baa40d` | `#c4870a` |
+| 21,500 ft | `#b2b30e` | `#c97a00` |
+| 25,000 ft | `#a3c42f` | `#cf6908` |
+| 28,500 ft | `#93d362` | `#d25c20` |
+| 32,000 ft | `#8ae08c` | `#d2503b` |
+| 36,000 ft | `#8aebb1` | `#cb4f53` |
+| 40,000 ft | `#98f3d0` | `#be546a` |

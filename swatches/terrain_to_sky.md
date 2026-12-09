@@ -1,6 +1,6 @@
 # Terrain to sky
 
-Green lowlands, olive, amber, coral, pink, then lavender sky.
+Grass green at the ground, through ochre and orange to pink and pale lilac at cruise.
 
 [All swatches](../README.md)
 
@@ -8,23 +8,29 @@ Green lowlands, olive, amber, coral, pink, then lavender sky.
 
 <img src="../images/swatches/terrain_to_sky.png" alt="Terrain to sky" width="720">
 
-[Download terrain_to_sky.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/terrain_to_sky.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAJp5gACh3mRkAZK6LAADI33sAAWj6eGAB9P-MsAKA-azxAyDl0_8)
+[Download terrain_to_sky.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/terrain_to_sky.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAADKFeAA1Gn0kAG2ScMQAoeZkbAEaakwAAZK-OCgDI34ALAWj-emQB9P6MsAI6_5XRAoD-nvMCtfKv_wLr5sH_AyDgzv4)
 
 ## Reverse
 
 <img src="../images/swatches/terrain_to_sky_reverse.png" alt="Terrain to sky reversed" width="720">
 
-[Download terrain_to_sky_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/terrain_to_sky_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA5dP_ACj5rPEAZP-MsADI-nhgAWjfewAB9K6LAAKAd5kZAyAmnmA)
+[Download terrain_to_sky_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/terrain_to_sky_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA4M7-AA3mwf8AG_Kv_wAo_p7zAEb_ldEAZP6MsADI_npkAWjfgAsB9K-OCgI6mpMAAoB5mRsCtWScMQLrRp9JAyAMoV4)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#269e60` | `#e5d3ff` |
-| 2,000 ft | `#779919` | `#f9acf1` |
-| 5,000 ft | `#ae8b00` | `#ff8cb0` |
-| 10,000 ft | `#df7b00` | `#fa7860` |
-| 18,000 ft | `#fa7860` | `#df7b00` |
-| 25,000 ft | `#ff8cb0` | `#ae8b00` |
-| 32,000 ft | `#f9acf1` | `#779919` |
-| 40,000 ft | `#e5d3ff` | `#269e60` |
+| 0 ft | `#0ca15e` | `#e0cefe` |
+| 650 ft | `#469f49` | `#e6c1ff` |
+| 1,350 ft | `#649c31` | `#f2afff` |
+| 2,000 ft | `#79991b` | `#fe9ef3` |
+| 3,500 ft | `#9a9300` | `#ff95d1` |
+| 5,000 ft | `#af8e0a` | `#fe8cb0` |
+| 10,000 ft | `#df800b` | `#fe7a64` |
+| 18,000 ft | `#fe7a64` | `#df800b` |
+| 25,000 ft | `#fe8cb0` | `#af8e0a` |
+| 28,500 ft | `#ff95d1` | `#9a9300` |
+| 32,000 ft | `#fe9ef3` | `#79991b` |
+| 34,650 ft | `#f2afff` | `#649c31` |
+| 37,350 ft | `#e6c1ff` | `#469f49` |
+| 40,000 ft | `#e0cefe` | `#0ca15e` |

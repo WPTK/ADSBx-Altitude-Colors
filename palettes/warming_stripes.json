@@ -5,35 +5,47 @@
   "stops": [
     {
       "altitude": 0,
-      "color": "#bf5449"
+      "color": "#b85c4f"
     },
     {
       "altitude": 2000,
-      "color": "#c65271"
+      "color": "#d14867"
     },
     {
       "altitude": 5000,
-      "color": "#c5569a"
+      "color": "#e03e99"
+    },
+    {
+      "altitude": 7500,
+      "color": "#e23ebe"
     },
     {
       "altitude": 10000,
-      "color": "#bf65c9"
+      "color": "#de46dd"
+    },
+    {
+      "altitude": 14000,
+      "color": "#cd61f6"
     },
     {
       "altitude": 18000,
-      "color": "#b180f0"
+      "color": "#ba7cfe"
+    },
+    {
+      "altitude": 21500,
+      "color": "#a992ff"
     },
     {
       "altitude": 25000,
-      "color": "#a0a4ff"
+      "color": "#9ba4fe"
     },
     {
       "altitude": 32000,
-      "color": "#9fc9ff"
+      "color": "#88c2fe"
     },
     {
       "altitude": 40000,
-      "color": "#ade6ff"
+      "color": "#75defe"
     }
   ]
 }

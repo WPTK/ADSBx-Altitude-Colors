@@ -1,6 +1,6 @@
 # Ember
 
-Magenta to red to orange to gold.
+Raspberry and red near the ground, through orange and gold to pale lime at cruise, like a fire cooling.
 
 [All swatches](../README.md)
 
@@ -8,23 +8,30 @@ Magenta to red to orange to gold.
 
 <img src="../images/swatches/ember.png" alt="Ember" width="720">
 
-[Download ember.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAp0uHACi8Sm0AZMpNSQDI1l8KAWjXfwAB9NCnHwKAyc1oAyDC7qI)
+[Download ember.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAsFaZABTDTIkAKNJEdgBG4j9aAGTrQj8AluxXHQDI52sKARjhfwYBaN2PDAGu254AAfTXrw8COtHAKwKAydFHAtDB4XMDIMLsog)
 
 ## Reverse
 
 <img src="../images/swatches/ember_reverse.png" alt="Ember reversed" width="720">
 
-[Download ember_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAwu6iACjJzWgAZNCnHwDI138AAWjWXwoB9MpNSQKAvEptAyCnS4c)
+[Download ember_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAwuyiABTB4XMAKMnRRwBG0cArAGTXrw8AltueAADI3Y8MARjhfwYBaOdrCgGu7FcdAfTrQj8COuI_WgKA0kR2AtDDTIkDILBWmQ)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#a74b87` | `#c2eea2` |
-| 2,000 ft | `#bc4a6d` | `#c9cd68` |
-| 5,000 ft | `#ca4d49` | `#d0a71f` |
-| 10,000 ft | `#d65f0a` | `#d77f00` |
-| 18,000 ft | `#d77f00` | `#d65f0a` |
-| 25,000 ft | `#d0a71f` | `#ca4d49` |
-| 32,000 ft | `#c9cd68` | `#bc4a6d` |
-| 40,000 ft | `#c2eea2` | `#a74b87` |
+| 0 ft | `#b05699` | `#c2eca2` |
+| 1,000 ft | `#c34c89` | `#c1e173` |
+| 2,000 ft | `#d24476` | `#c9d147` |
+| 3,500 ft | `#e23f5a` | `#d1c02b` |
+| 5,000 ft | `#eb423f` | `#d7af0f` |
+| 7,500 ft | `#ec571d` | `#db9e00` |
+| 10,000 ft | `#e76b0a` | `#dd8f0c` |
+| 14,000 ft | `#e17f06` | `#e17f06` |
+| 18,000 ft | `#dd8f0c` | `#e76b0a` |
+| 21,500 ft | `#db9e00` | `#ec571d` |
+| 25,000 ft | `#d7af0f` | `#eb423f` |
+| 28,500 ft | `#d1c02b` | `#e23f5a` |
+| 32,000 ft | `#c9d147` | `#d24476` |
+| 36,000 ft | `#c1e173` | `#c34c89` |
+| 40,000 ft | `#c2eca2` | `#b05699` |
