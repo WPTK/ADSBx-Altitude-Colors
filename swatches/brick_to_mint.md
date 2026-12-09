@@ -34,3 +34,21 @@ Brick red near the ground, through orange and mustard to lime and mint at cruise
 | 32,000 ft | `#8ae08c` | `#d2503b` |
 | 36,000 ft | `#8aebb1` | `#cb4f53` |
 | 40,000 ft | `#98f3d0` | `#be546a` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Brick to mint on OpenStreetMap ADSBx](../images/maps/brick_to_mint_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Brick to mint reversed on OpenStreetMap ADSBx](../images/maps/brick_to_mint_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Brick to mint on OpenFreeMap Dark](../images/maps/brick_to_mint_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Brick to mint reversed on OpenFreeMap Dark](../images/maps/brick_to_mint_reverse_dark.jpg)

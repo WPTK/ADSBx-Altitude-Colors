@@ -34,3 +34,21 @@ Jade and green near the ground, through olive and amber to pale pink at cruise.
 | 32,000 ft | `#feae80` | `#0ba055` |
 | 36,000 ft | `#ffbaa3` | `#009d6b` |
 | 40,000 ft | `#fec7be` | `#0b997d` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Olive to cream on OpenStreetMap ADSBx](../images/maps/olive_to_cream_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Olive to cream reversed on OpenStreetMap ADSBx](../images/maps/olive_to_cream_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Olive to cream on OpenFreeMap Dark](../images/maps/olive_to_cream_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Olive to cream reversed on OpenFreeMap Dark](../images/maps/olive_to_cream_reverse_dark.jpg)

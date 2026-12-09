@@ -31,3 +31,21 @@ Rust and crimson low down, through magenta and violet to icy blue at cruise.
 | 25,000 ft | `#9ba4fe` | `#e03e99` |
 | 32,000 ft | `#88c2fe` | `#d14867` |
 | 40,000 ft | `#75defe` | `#b85c4f` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Warming stripes on OpenStreetMap ADSBx](../images/maps/warming_stripes_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Warming stripes reversed on OpenStreetMap ADSBx](../images/maps/warming_stripes_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Warming stripes on OpenFreeMap Dark](../images/maps/warming_stripes_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Warming stripes reversed on OpenFreeMap Dark](../images/maps/warming_stripes_reverse_dark.jpg)

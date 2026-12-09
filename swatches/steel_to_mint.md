@@ -34,3 +34,21 @@ Periwinkle and blue near the ground, through cyan and green to pale lime at crui
 | 32,000 ft | `#a6e489` | `#5186fd` |
 | 36,000 ft | `#cee58d` | `#697bff` |
 | 40,000 ft | `#eae89f` | `#826efd` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Steel to mint on OpenStreetMap ADSBx](../images/maps/steel_to_mint_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Steel to mint reversed on OpenStreetMap ADSBx](../images/maps/steel_to_mint_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Steel to mint on OpenFreeMap Dark](../images/maps/steel_to_mint_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Steel to mint reversed on OpenFreeMap Dark](../images/maps/steel_to_mint_reverse_dark.jpg)

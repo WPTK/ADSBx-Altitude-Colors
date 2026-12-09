@@ -33,3 +33,21 @@ Weather-radar order: cyan and green low down, through yellow and orange to pink 
 | 28,500 ft | `#ffa085` | `#00b591` |
 | 32,000 ft | `#fea5a7` | `#0eaea6` |
 | 40,000 ft | `#feade5` | `#0da2c4` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![NEXRAD radar on OpenStreetMap ADSBx](../images/maps/nexrad_radar_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![NEXRAD radar reversed on OpenStreetMap ADSBx](../images/maps/nexrad_radar_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![NEXRAD radar on OpenFreeMap Dark](../images/maps/nexrad_radar_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![NEXRAD radar reversed on OpenFreeMap Dark](../images/maps/nexrad_radar_reverse_dark.jpg)

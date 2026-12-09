@@ -35,3 +35,21 @@ A full turn of the color wheel: dusky violet at the ground through pink, coral, 
 | 32,000 ft | `#44f7db` | `#b67ebc` |
 | 36,000 ft | `#6df6fa` | `#a573b6` |
 | 40,000 ft | `#abf0ff` | `#9061ab` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Helix on OpenStreetMap ADSBx](../images/maps/helix_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Helix reversed on OpenStreetMap ADSBx](../images/maps/helix_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Helix on OpenFreeMap Dark](../images/maps/helix_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Helix reversed on OpenFreeMap Dark](../images/maps/helix_reverse_dark.jpg)

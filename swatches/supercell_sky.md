@@ -34,3 +34,21 @@ Color-blind friendly. Blue near the ground, through teal and green to warm gold 
 | 32,000 ft | `#fece35` | `#0b92c3` |
 | 36,000 ft | `#ffd67e` | `#1782cb` |
 | 40,000 ft | `#ffdea0` | `#326ad6` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Supercell sky on OpenStreetMap ADSBx](../images/maps/supercell_sky_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Supercell sky reversed on OpenStreetMap ADSBx](../images/maps/supercell_sky_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Supercell sky on OpenFreeMap Dark](../images/maps/supercell_sky_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Supercell sky reversed on OpenFreeMap Dark](../images/maps/supercell_sky_reverse_dark.jpg)

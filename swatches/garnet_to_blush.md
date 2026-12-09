@@ -32,3 +32,21 @@ Bronze and burnt orange near the ground, through red and hot pink to pale lavend
 | 32,000 ft | `#ddaffe` | `#ba5f08` |
 | 36,000 ft | `#d7c5ff` | `#aa671c` |
 | 40,000 ft | `#d9d6fe` | `#976f36` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Garnet to blush on OpenStreetMap ADSBx](../images/maps/garnet_to_blush_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Garnet to blush reversed on OpenStreetMap ADSBx](../images/maps/garnet_to_blush_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Garnet to blush on OpenFreeMap Dark](../images/maps/garnet_to_blush_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Garnet to blush reversed on OpenFreeMap Dark](../images/maps/garnet_to_blush_reverse_dark.jpg)

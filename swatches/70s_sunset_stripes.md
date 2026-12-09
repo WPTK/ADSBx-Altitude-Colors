@@ -33,3 +33,21 @@ Plum and rose near the ground, through orange and gold to pale green at cruise, 
 | 32,000 ft | `#cfd055` | `#ba65b4` |
 | 36,000 ft | `#c2e07e` | `#a56dbd` |
 | 40,000 ft | `#beeca6` | `#8e77bd` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![70s sunset stripes on OpenStreetMap ADSBx](../images/maps/70s_sunset_stripes_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![70s sunset stripes reversed on OpenStreetMap ADSBx](../images/maps/70s_sunset_stripes_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![70s sunset stripes on OpenFreeMap Dark](../images/maps/70s_sunset_stripes_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![70s sunset stripes reversed on OpenFreeMap Dark](../images/maps/70s_sunset_stripes_reverse_dark.jpg)

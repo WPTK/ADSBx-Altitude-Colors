@@ -34,3 +34,21 @@ Grass green at the ground, through ochre and orange to pink and pale lilac at cr
 | 34,650 ft | `#f2afff` | `#649c31` |
 | 37,350 ft | `#e6c1ff` | `#469f49` |
 | 40,000 ft | `#e0cefe` | `#0ca15e` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Terrain to sky on OpenStreetMap ADSBx](../images/maps/terrain_to_sky_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Terrain to sky reversed on OpenStreetMap ADSBx](../images/maps/terrain_to_sky_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Terrain to sky on OpenFreeMap Dark](../images/maps/terrain_to_sky_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Terrain to sky reversed on OpenFreeMap Dark](../images/maps/terrain_to_sky_reverse_dark.jpg)

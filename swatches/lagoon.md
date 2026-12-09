@@ -33,3 +33,21 @@ Color-blind friendly. Deep blue low down, through teal and sea green to lemon ye
 | 28,500 ft | `#acd878` | `#0090bc` |
 | 32,000 ft | `#c4de68` | `#0882c1` |
 | 40,000 ft | `#f3e928` | `#2c6abe` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Lagoon on OpenStreetMap ADSBx](../images/maps/lagoon_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Lagoon reversed on OpenStreetMap ADSBx](../images/maps/lagoon_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Lagoon on OpenFreeMap Dark](../images/maps/lagoon_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Lagoon reversed on OpenFreeMap Dark](../images/maps/lagoon_reverse_dark.jpg)

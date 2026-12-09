@@ -35,3 +35,21 @@ Raspberry and red near the ground, through orange and gold to pale lime at cruis
 | 32,000 ft | `#c9d147` | `#d24476` |
 | 36,000 ft | `#c1e173` | `#c34c89` |
 | 40,000 ft | `#c2eca2` | `#b05699` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Ember on OpenStreetMap ADSBx](../images/maps/ember_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Ember reversed on OpenStreetMap ADSBx](../images/maps/ember_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Ember on OpenFreeMap Dark](../images/maps/ember_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Ember reversed on OpenFreeMap Dark](../images/maps/ember_reverse_dark.jpg)

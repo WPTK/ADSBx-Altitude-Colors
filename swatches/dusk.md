@@ -31,3 +31,21 @@ The original map-tested ramp: blue at the ground, through violet and rose to cor
 | 25,000 ft | `#fe976e` | `#d15ce8` |
 | 32,000 ft | `#fbb561` | `#9771fd` |
 | 40,000 ft | `#ecd477` | `#5086fd` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Dusk on OpenStreetMap ADSBx](../images/maps/dusk_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Dusk reversed on OpenStreetMap ADSBx](../images/maps/dusk_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Dusk on OpenFreeMap Dark](../images/maps/dusk_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Dusk reversed on OpenFreeMap Dark](../images/maps/dusk_reverse_dark.jpg)

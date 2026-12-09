@@ -34,3 +34,21 @@ Olive near the ground, through green and teal to periwinkle and lilac at cruise.
 | 32,000 ft | `#b1a6fe` | `#539b22` |
 | 36,000 ft | `#d0a2f8` | `#6e9100` |
 | 40,000 ft | `#ed9ded` | `#818508` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Olive to lilac on OpenStreetMap ADSBx](../images/maps/olive_to_lilac_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Olive to lilac reversed on OpenStreetMap ADSBx](../images/maps/olive_to_lilac_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Olive to lilac on OpenFreeMap Dark](../images/maps/olive_to_lilac_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Olive to lilac reversed on OpenFreeMap Dark](../images/maps/olive_to_lilac_reverse_dark.jpg)

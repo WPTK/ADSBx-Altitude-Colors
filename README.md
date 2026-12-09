@@ -3,6 +3,10 @@ Or colours if you fight for the crown.
 
 Custom altitude color swatches for the new ADS-B Exchange map beta at [globe2.adsbexchange.com](https://globe2.adsbexchange.com/). A swatch changes the colors the map uses to show how high each aircraft is flying. There are 23 of them, and each one also comes reversed.
 
+<img src="images/maps/supercell_sky_osm.jpg" alt="Aircraft on the map, colored by altitude with Supercell sky" width="720">
+
+*Supercell sky on the default map.*
+
 <!-- which-one-should-i-pick: start -->
 
 ## Which one should I pick?

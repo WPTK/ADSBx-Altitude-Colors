@@ -33,3 +33,21 @@ Mustard and sage near the ground, through green and cyan to icy lavender at crui
 | 28,500 ft | `#65bffe` | `#8ca72f` |
 | 32,000 ft | `#8ebafe` | `#9e9a0b` |
 | 40,000 ft | `#c6aefe` | `#aa7f08` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Sage to ice on OpenStreetMap ADSBx](../images/maps/sage_to_ice_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Sage to ice reversed on OpenStreetMap ADSBx](../images/maps/sage_to_ice_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Sage to ice on OpenFreeMap Dark](../images/maps/sage_to_ice_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Sage to ice reversed on OpenFreeMap Dark](../images/maps/sage_to_ice_reverse_dark.jpg)

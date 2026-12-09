@@ -33,3 +33,21 @@ Violet near the ground, through ocean blue and turquoise to sea-foam green at cr
 | 32,000 ft | `#4debab` | `#8485fd` |
 | 36,000 ft | `#88ee9d` | `#9778fe` |
 | 40,000 ft | `#b8eda2` | `#ae66fd` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Deep sea on OpenStreetMap ADSBx](../images/maps/deep_sea_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Deep sea reversed on OpenStreetMap ADSBx](../images/maps/deep_sea_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Deep sea on OpenFreeMap Dark](../images/maps/deep_sea_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Deep sea reversed on OpenFreeMap Dark](../images/maps/deep_sea_reverse_dark.jpg)

@@ -32,3 +32,21 @@ Color-blind friendly. Copper and amber near the ground, turning to green and bri
 | 32,000 ft | `#41f4c5` | `#bf6e08` |
 | 36,000 ft | `#37fbe0` | `#ba5f06` |
 | 40,000 ft | `#5efff5` | `#b34c05` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Copper patina on OpenStreetMap ADSBx](../images/maps/copper_patina_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Copper patina reversed on OpenStreetMap ADSBx](../images/maps/copper_patina_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Copper patina on OpenFreeMap Dark](../images/maps/copper_patina_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Copper patina reversed on OpenFreeMap Dark](../images/maps/copper_patina_reverse_dark.jpg)

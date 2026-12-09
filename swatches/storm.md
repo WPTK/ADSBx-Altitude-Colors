@@ -34,3 +34,21 @@ Orchid and purple low down, through cornflower and sky blue to aqua and mint at 
 | 32,000 ft | `#16e6d1` | `#c06ce7` |
 | 36,000 ft | `#65eac2` | `#cb67ce` |
 | 40,000 ft | `#9ee9bd` | `#cf68ae` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Storm on OpenStreetMap ADSBx](../images/maps/storm_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Storm reversed on OpenStreetMap ADSBx](../images/maps/storm_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Storm on OpenFreeMap Dark](../images/maps/storm_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Storm reversed on OpenFreeMap Dark](../images/maps/storm_reverse_dark.jpg)

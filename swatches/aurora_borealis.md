@@ -33,3 +33,21 @@ Green and teal near the ground, through sky blue and violet to pink at cruise, l
 | 32,000 ft | `#fa7ced` | `#0da691` |
 | 36,000 ft | `#ff8ccf` | `#1fa678` |
 | 40,000 ft | `#fe9bbd` | `#40a54c` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Aurora borealis on OpenStreetMap ADSBx](../images/maps/aurora_borealis_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Aurora borealis reversed on OpenStreetMap ADSBx](../images/maps/aurora_borealis_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Aurora borealis on OpenFreeMap Dark](../images/maps/aurora_borealis_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Aurora borealis reversed on OpenFreeMap Dark](../images/maps/aurora_borealis_reverse_dark.jpg)

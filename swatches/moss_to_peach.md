@@ -34,3 +34,21 @@ Teal and green near the ground, through lime and gold to peach at cruise.
 | 32,000 ft | `#fec164` | `#0eaba9` |
 | 36,000 ft | `#ffca94` | `#00a6b7` |
 | 40,000 ft | `#ffd4b4` | `#0da0c8` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Moss to peach on OpenStreetMap ADSBx](../images/maps/moss_to_peach_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Moss to peach reversed on OpenStreetMap ADSBx](../images/maps/moss_to_peach_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Moss to peach on OpenFreeMap Dark](../images/maps/moss_to_peach_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Moss to peach reversed on OpenFreeMap Dark](../images/maps/moss_to_peach_reverse_dark.jpg)

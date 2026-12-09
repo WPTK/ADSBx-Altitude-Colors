@@ -35,3 +35,21 @@ Teal and blue near the ground, through lavender and pink to soft apricot at crui
 | 32,000 ft | `#fe93a2` | `#0c9de3` |
 | 36,000 ft | `#f9a39d` | `#00a1cc` |
 | 40,000 ft | `#f2b1a0` | `#0da3b6` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Lavender fields on OpenStreetMap ADSBx](../images/maps/lavender_fields_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Lavender fields reversed on OpenStreetMap ADSBx](../images/maps/lavender_fields_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Lavender fields on OpenFreeMap Dark](../images/maps/lavender_fields_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Lavender fields reversed on OpenFreeMap Dark](../images/maps/lavender_fields_reverse_dark.jpg)

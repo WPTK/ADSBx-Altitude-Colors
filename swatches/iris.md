@@ -35,3 +35,21 @@ Crimson and magenta near the ground, through violet and sky blue to bright mint 
 | 32,000 ft | `#17e9fa` | `#d117ab` |
 | 36,000 ft | `#45f6ea` | `#d70079` |
 | 40,000 ft | `#7fffd7` | `#d41039` |
+
+## On the map
+
+### Forward, OpenStreetMap ADSBx
+
+![Iris on OpenStreetMap ADSBx](../images/maps/iris_osm.jpg)
+
+### Reverse, OpenStreetMap ADSBx
+
+![Iris reversed on OpenStreetMap ADSBx](../images/maps/iris_reverse_osm.jpg)
+
+### Forward, OpenFreeMap Dark
+
+![Iris on OpenFreeMap Dark](../images/maps/iris_dark.jpg)
+
+### Reverse, OpenFreeMap Dark
+
+![Iris reversed on OpenFreeMap Dark](../images/maps/iris_reverse_dark.jpg)
