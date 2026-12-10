@@ -1,5 +1,7 @@
 # Tol bright
 
+**Color-blind friendly**
+
 Paul Tol's Bright qualitative scheme: blue, red, green, yellow, cyan, purple, gray.
 
 **Where the colors come from:** sronpersonalpages.nl/~pault: blue #4477AA, red #EE6677, green #228833, yellow #CCBB44, cyan #66CCEE, purple #AA3377, gray #BBBBBB.

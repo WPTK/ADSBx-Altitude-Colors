@@ -1,5 +1,7 @@
 # Buda
 
+**Color-blind friendly**
+
 Crameri's buda: magenta at the ground, through rose and salmon to gold and yellow at cruise.
 
 **Where the colors come from:** Scientific color maps (F. Crameri), 'buda', samples 1 to 14 of 15 from the published table (cmcrameri).
