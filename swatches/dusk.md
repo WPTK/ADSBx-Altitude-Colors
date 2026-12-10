@@ -4,6 +4,8 @@ Red at the ground, through orange and pink to blue at cruise: the dusk sky from 
 
 **Where the colors come from:** Wikipedia Sunset (red and orange at the horizon) and Belt of Venus (pink band above, blue overhead). Wikipedia List of colors: Red (Pantone) #ED2939, Orange #FF8000, Pink #FF80C0, Blue (Crayola) #1F75FE.
 
+**Category:** [Sky and weather](../README.md#sky-and-weather)
+
 [All swatches](../README.md)
 
 ## Forward

@@ -4,6 +4,8 @@ pH paper from strong acid to strong alkali: red at the ground, through orange, y
 
 **Where the colors come from:** Wikipedia Universal indicator: red (pH 3 and below), orange and yellow (4-6), green (7), blue (8-10), violet (11 and up). Wikipedia List of colors: Red (Pantone) #ED2939, Orange #FF8000, Yellow (Munsell) #EFCC00, Green (Pantone) #00AD43, Blue (Crayola) #1F75FE, Violet #8000FF.
 
+**Category:** [Science and materials](../README.md#science-and-materials)
+
 [All swatches](../README.md)
 
 ## Forward

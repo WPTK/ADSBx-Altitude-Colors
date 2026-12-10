@@ -4,6 +4,8 @@ Highlighter inks: yellow at the ground, through orange, pink and purple to blue 
 
 **Where the colors come from:** Highlighter swatches (eggradients.com): yellow #F5F501, orange #FFA500, pink #FE4EDA, purple #BF00FF, blue #0892D0, green #67FF01.
 
+**Category:** [Art, design and culture](../README.md#art-design-and-culture)
+
 [All swatches](../README.md)
 
 ## Forward

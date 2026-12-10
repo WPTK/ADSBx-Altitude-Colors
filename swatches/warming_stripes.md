@@ -4,6 +4,8 @@ Ed Hawkins' warming-stripes colors: deepest red at the ground, through the reds 
 
 **Where the colors come from:** ColorBrewer 9-class Reds and Blues, the 8 most saturated of each (Hawkins' scale); 15 of the 16, the palest blue #DEEBF7 left out to fit 15 stops.
 
+**Category:** [Sky and weather](../README.md#sky-and-weather)
+
 [All swatches](../README.md)
 
 ## Forward

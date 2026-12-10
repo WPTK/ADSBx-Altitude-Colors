@@ -4,6 +4,8 @@ The Belt of Venus from the horizon up: violet-blue Earth shadow at the ground, t
 
 **Where the colors come from:** Wikipedia Belt of Venus / atoptics: the dark blue Earth shadow on the horizon, a rose band 10-20 deg above it, blue sky above. Wikipedia List of colors: Violet-blue (Crayola) #766EC8, Rose #FF0080, Light sky blue #87CEFA.
 
+**Category:** [Sky and weather](../README.md#sky-and-weather)
+
 [All swatches](../README.md)
 
 ## Forward

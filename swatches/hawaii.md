@@ -4,6 +4,8 @@ Crameri's hawaii: magenta at the ground, through rust and olive-gold to green an
 
 **Where the colors come from:** Scientific color maps (F. Crameri), 'hawaii', all 15 samples of the published 256-row table (cmcrameri).
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

@@ -4,6 +4,8 @@ A common kingfisher from belly to back: orange and rufous at the ground, to the 
 
 **Where the colors come from:** Wikipedia Common kingfisher and RSPB: orange-rufous underparts, azure back, green-blue upperparts. Wikipedia List of colors: Orange #FF8000, Rufous #A81C07, Azure #007FFF, Green-blue #1164B4. The computed blend from rufous to azure passes through violet.
 
+**Category:** [Nature and animals](../README.md#nature-and-animals)
+
 [All swatches](../README.md)
 
 ## Forward

@@ -4,6 +4,8 @@ A relief-map climb: lowland green, through pale yellow, tan and brown to gray ro
 
 **Where the colors come from:** Wikipedia topographic-map convention (hypsometric tints, low to high), then sky blue #87CEEB.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

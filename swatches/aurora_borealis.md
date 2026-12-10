@@ -4,6 +4,8 @@ The aurora's emission lines: nitrogen violet at the ground, oxygen green in the 
 
 **Where the colors come from:** NOAA SWPC aurora tutorial: violet lower border (nitrogen, 427.8 nm), green oxygen 557.7 nm, red oxygen 630.0 nm at the top. Colors computed from the three wavelengths (CIE 1931 to sRGB, coloraide); the blend between them is computed.
 
+**Category:** [Sky and weather](../README.md#sky-and-weather)
+
 [All swatches](../README.md)
 
 ## Forward

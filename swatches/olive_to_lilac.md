@@ -4,6 +4,8 @@ Olive at the ground, through sea green and cadet blue to medium purple and lilac
 
 **Where the colors come from:** CSS named colors olive #808000, mediumseagreen #3CB371, cadetblue #5F9EA0, mediumpurple #9370DB; Wikipedia lilac #C8A2C8.
 
+**Category:** [Art, design and culture](../README.md#art-design-and-culture)
+
 [All swatches](../README.md)
 
 ## Forward

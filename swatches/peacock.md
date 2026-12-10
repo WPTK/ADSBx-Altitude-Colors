@@ -4,6 +4,8 @@ A peacock's train: bronze at the ground, through green to the blue of the eyespo
 
 **Where the colors come from:** Wikipedia Indian peafowl: bronze-green train, green and a blue ring in the eyespot. Wikipedia List of colors: Bronze #CD7F32, Green (Pantone) #00AD43, Blue (Crayola) #1F75FE.
 
+**Category:** [Nature and animals](../README.md#nature-and-animals)
+
 [All swatches](../README.md)
 
 ## Forward

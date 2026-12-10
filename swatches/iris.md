@@ -4,6 +4,8 @@ The bearded iris: blue iris at the ground, through blue-violet and lavender to t
 
 **Where the colors come from:** RHS Iris germanica: bluish-violet petals, yellow beards. Pantone Blue Iris 18-3943 #5A5B9F (Color of the Year 2008); Wikipedia List of colors: Blue-violet #8A2BE2, Lavender (floral) #B57EDC, Yellow (Munsell) #EFCC00.
 
+**Category:** [Nature and animals](../README.md#nature-and-animals)
+
 [All swatches](../README.md)
 
 ## Forward

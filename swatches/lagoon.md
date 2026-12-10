@@ -4,6 +4,8 @@ Blue water at the ground, through turquoise to the sand of the shallows at cruis
 
 **Where the colors come from:** National Geographic Lagoon: shallow atoll lagoons are light blue over pale sand. Wikipedia: Blue (Crayola) #1F75FE, Turquoise #40E0D0, Sand #C2B280.
 
+**Category:** [Nature and animals](../README.md#nature-and-animals)
+
 [All swatches](../README.md)
 
 ## Forward

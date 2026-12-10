@@ -6,6 +6,8 @@ ColorBrewer's yellow-orange-red, made to read for color-blind viewers: pale yell
 
 **Where the colors come from:** ColorBrewer 2.0 (C. Brewer, colorbrewer2.org) sequential YlOrRd, marked color-blind safe there; matplotlib's 'YlOrRd' (the ColorBrewer table), sampled 0 to 1.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

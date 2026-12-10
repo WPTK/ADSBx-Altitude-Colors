@@ -1,0 +1,67 @@
+{
+  "format": "ax-globe altitude colours",
+  "version": 1,
+  "unit": "ft",
+  "stops": [
+    {
+      "altitude": 0,
+      "color": "#4169e1"
+    },
+    {
+      "altitude": 1000,
+      "color": "#008bf1"
+    },
+    {
+      "altitude": 2000,
+      "color": "#00a9dd"
+    },
+    {
+      "altitude": 3500,
+      "color": "#00c5d1"
+    },
+    {
+      "altitude": 5000,
+      "color": "#00dcc0"
+    },
+    {
+      "altitude": 7500,
+      "color": "#00f398"
+    },
+    {
+      "altitude": 10000,
+      "color": "#68ff33"
+    },
+    {
+      "altitude": 14000,
+      "color": "#4dda43"
+    },
+    {
+      "altitude": 18000,
+      "color": "#0bab50"
+    },
+    {
+      "altitude": 21500,
+      "color": "#69a418"
+    },
+    {
+      "altitude": 25000,
+      "color": "#a39e00"
+    },
+    {
+      "altitude": 28500,
+      "color": "#cc9600"
+    },
+    {
+      "altitude": 32000,
+      "color": "#f58700"
+    },
+    {
+      "altitude": 36000,
+      "color": "#ff6a2d"
+    },
+    {
+      "altitude": 40000,
+      "color": "#ff0000"
+    }
+  ]
+}

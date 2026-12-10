@@ -4,6 +4,8 @@ The gases in sign tubes: neon's orange-red at the ground, helium's peach, argon'
 
 **Where the colors come from:** Getty, Neon, ch. 1: neon orange-red, helium faint peach-pink, argon violet, argon with mercury light turquoise blue. Wikipedia List of colors: Red-orange (color wheel) #FF4500, Peach (Crayola) #FFCBA4, Violet #8000FF, Turquoise blue #00FFEF.
 
+**Category:** [Science and materials](../README.md#science-and-materials)
+
 [All swatches](../README.md)
 
 ## Forward

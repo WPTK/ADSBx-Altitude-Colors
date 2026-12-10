@@ -4,6 +4,8 @@ Signal colors: green at the ground, through amber to red at cruise.
 
 **Where the colors come from:** RAL signal-color approximations: traffic green 6024 #008754, traffic yellow 1023 #F0CA00, traffic red 3020 #C1121C.
 
+**Category:** [Standards and transit](../README.md#standards-and-transit)
+
 [All swatches](../README.md)
 
 ## Forward

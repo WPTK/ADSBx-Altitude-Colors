@@ -1,0 +1,19 @@
+{
+  "format": "ax-globe altitude colours",
+  "version": 1,
+  "unit": "ft",
+  "stops": [
+    {
+      "altitude": 0,
+      "color": "#ffffff"
+    },
+    {
+      "altitude": 14000,
+      "color": "#ff55ff"
+    },
+    {
+      "altitude": 40000,
+      "color": "#55ffff"
+    }
+  ]
+}
