@@ -1,5 +1,7 @@
 # Purple to amber
 
+**Color-blind friendly**
+
 Deep purple at the ground through lilac and pale cream to orange and dark amber at cruise (ColorBrewer PuOr, reversed).
 
 **Where the colors come from:** matplotlib (ColorBrewer) color map 'PuOr_r', sampled from 0.03 to 0.97.

@@ -1,5 +1,7 @@
 # Tol muted
 
+**Color-blind friendly**
+
 Paul Tol's Muted scheme: 9 softened colors (rose, indigo, sand, green, cyan, wine, teal, olive, purple).
 
 **Where the colors come from:** sronpersonalpages.nl/~pault: rose #CC6677, indigo #332288, sand #DDCC77, green #117733, cyan #88CCEE, wine #882255, teal #44AA99, olive #999933, purple #AA4499.

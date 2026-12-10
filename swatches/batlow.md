@@ -1,5 +1,7 @@
 # Batlow
 
+**Color-blind friendly**
+
 Crameri's batlow: teal at the ground, through olive and ochre to salmon and pink at cruise.
 
 **Where the colors come from:** Scientific color maps (F. Crameri), 'batlow', samples 5 to 15 of 15 from the published table (cmcrameri); the darkest blues left out.

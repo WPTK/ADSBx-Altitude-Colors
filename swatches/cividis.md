@@ -1,5 +1,7 @@
 # Cividis
 
+**Color-blind friendly**
+
 Cividis, made for color-blind readers: slate blue-gray at the ground, through olive-gray to yellow at cruise.
 
 **Where the colors come from:** Matplotlib 'cividis' (Nunez, Anderton and Renslow 2018, PLoS ONE), designed to read the same with color-vision deficiency; sampled from 0.35 to 0.98.

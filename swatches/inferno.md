@@ -1,5 +1,7 @@
 # Inferno
 
+**Color-blind friendly**
+
 Matplotlib's inferno: plum at the ground, through crimson and orange to yellow at cruise.
 
 **Where the colors come from:** Matplotlib 'inferno', sampled from 0.35 to 0.95.

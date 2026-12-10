@@ -1,5 +1,7 @@
 # Viridis
 
+**Color-blind friendly**
+
 Matplotlib's viridis: blue-violet at the ground, through teal and green to yellow at cruise.
 
 **Where the colors come from:** Matplotlib 'viridis' (van der Walt and Smith 2015), sampled from 0.25 to 1.00.

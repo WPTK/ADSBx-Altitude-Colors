@@ -1,5 +1,7 @@
 # Magma
 
+**Color-blind friendly**
+
 Matplotlib's magma: purple at the ground, through magenta and coral to pale gold at cruise.
 
 **Where the colors come from:** Matplotlib 'magma', sampled from 0.40 to 0.97.

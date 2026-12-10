@@ -1,5 +1,7 @@
 # Plasma
 
+**Color-blind friendly**
+
 Matplotlib's plasma color map: purple at the ground, through magenta, pink and orange to yellow at cruise.
 
 **Where the colors come from:** Plasma (van der Walt & Smith, matplotlib), 0.38-0.95 of the range (the dark-blue start would vanish on the dark layer).

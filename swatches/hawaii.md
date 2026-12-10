@@ -1,5 +1,7 @@
 # Hawaii
 
+**Color-blind friendly**
+
 Crameri's hawaii: magenta at the ground, through rust and olive-gold to green and pale cyan at cruise.
 
 **Where the colors come from:** Scientific color maps (F. Crameri), 'hawaii', all 15 samples of the published 256-row table (cmcrameri).
