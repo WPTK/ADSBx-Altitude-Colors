@@ -4,6 +4,8 @@ Matplotlib's magma: purple at the ground, through magenta and coral to pale gold
 
 **Where the colors come from:** Matplotlib 'magma', sampled from 0.40 to 0.97.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

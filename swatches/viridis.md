@@ -4,6 +4,8 @@ Matplotlib's viridis: blue-violet at the ground, through teal and green to yello
 
 **Where the colors come from:** Matplotlib 'viridis' (van der Walt and Smith 2015), sampled from 0.25 to 1.00.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

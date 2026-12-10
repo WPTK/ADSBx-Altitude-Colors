@@ -4,6 +4,8 @@ The National Weather Service radar reflectivity scale, 5 to 70 dBZ: cyan and blu
 
 **Where the colors come from:** MetPy NWSReflectivity color table (NWS RIDGE scale), one stop per 5 dBZ bin; the 75 dBZ bin (black in MetPy, white on some NWS displays) is left out.
 
+**Category:** [Sky and weather](../README.md#sky-and-weather)
+
 [All swatches](../README.md)
 
 ## Forward

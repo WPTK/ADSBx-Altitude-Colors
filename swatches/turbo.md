@@ -4,6 +4,8 @@ Google's Turbo color map: indigo-blue at the ground, through cyan, green and yel
 
 **Where the colors come from:** Turbo (Mikhailov, Google 2019), matplotlib's copy of the published table, 0.15-0.90 of the range (the near-black ends would vanish on the dark layer).
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

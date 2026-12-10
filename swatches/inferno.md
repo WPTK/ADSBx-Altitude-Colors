@@ -4,6 +4,8 @@ Matplotlib's inferno: plum at the ground, through crimson and orange to yellow a
 
 **Where the colors come from:** Matplotlib 'inferno', sampled from 0.35 to 0.95.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

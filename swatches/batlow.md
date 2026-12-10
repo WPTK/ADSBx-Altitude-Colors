@@ -4,6 +4,8 @@ Crameri's batlow: teal at the ground, through olive and ochre to salmon and pink
 
 **Where the colors come from:** Scientific color maps (F. Crameri), 'batlow', samples 5 to 15 of 15 from the published table (cmcrameri); the darkest blues left out.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

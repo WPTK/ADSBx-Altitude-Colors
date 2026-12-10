@@ -4,6 +4,8 @@ The visible spectrum, full strength: red at the ground, through orange, yellow, 
 
 **Where the colors come from:** Spectral colors 630 to 470 nm (CIE 1931 color-matching functions, full saturation), spaced evenly by color difference.
 
+**Category:** [Science and materials](../README.md#science-and-materials)
+
 [All swatches](../README.md)
 
 ## Forward

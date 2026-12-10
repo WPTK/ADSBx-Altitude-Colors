@@ -4,6 +4,8 @@ Ocean temperature from cmocean: purple at the ground, through rose and orange to
 
 **Where the colors come from:** cmocean 'thermal' (Thyng et al. 2016, Oceanography), samples 6 to 14 of 15 from the published table; the darkest blues left out.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

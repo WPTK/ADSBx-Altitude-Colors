@@ -4,6 +4,8 @@ Matplotlib's plasma color map: purple at the ground, through magenta, pink and o
 
 **Where the colors come from:** Plasma (van der Walt & Smith, matplotlib), 0.38-0.95 of the range (the dark-blue start would vanish on the dark layer).
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

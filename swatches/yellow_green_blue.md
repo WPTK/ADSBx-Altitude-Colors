@@ -6,6 +6,8 @@ ColorBrewer's yellow-green-blue, made to read for color-blind viewers: pale yell
 
 **Where the colors come from:** ColorBrewer 2.0 sequential YlGnBu, marked color-blind safe there; matplotlib's 'YlGnBu' (the ColorBrewer table), sampled 0.15 to 1 (the near-white end left out).
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

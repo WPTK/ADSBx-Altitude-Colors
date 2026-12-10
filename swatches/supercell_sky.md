@@ -4,6 +4,8 @@ Storm blue at the ground, through blue-green and yellow-green to the gold of a l
 
 **Where the colors come from:** NSSL hail FAQ and Bohren (1993): storm light is bluish, turns blue-green to yellow-green near hail, and a low sun adds gold. Wikipedia List of colors: Blue (NCS) #0087BD, Yellow-green #9ACD32, Orange-yellow #F5BD1F.
 
+**Category:** [Sky and weather](../README.md#sky-and-weather)
+
 [All swatches](../README.md)
 
 ## Forward

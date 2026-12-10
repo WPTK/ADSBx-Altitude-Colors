@@ -4,6 +4,8 @@ Brick red at the ground, through orange, gold and yellow-green to mint at cruise
 
 **Where the colors come from:** Wikipedia brick red #CB4154 and mint #3EB489; between them CSS named colors darkorange, gold, yellowgreen.
 
+**Category:** [Art, design and culture](../README.md#art-design-and-culture)
+
 [All swatches](../README.md)
 
 ## Forward

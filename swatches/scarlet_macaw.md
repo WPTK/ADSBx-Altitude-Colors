@@ -4,6 +4,8 @@ A scarlet macaw's wing from shoulder to tip: scarlet at the ground, through yell
 
 **Where the colors come from:** Wikipedia Scarlet macaw: scarlet body, yellow coverts, green band, blue flight feathers. Wikipedia List of colors: Scarlet #FF2400, Yellow (NCS) #FFD300, Green (Pantone) #00AD43, Blue (Crayola) #1F75FE.
 
+**Category:** [Nature and animals](../README.md#nature-and-animals)
+
 [All swatches](../README.md)
 
 ## Forward

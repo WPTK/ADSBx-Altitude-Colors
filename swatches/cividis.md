@@ -4,6 +4,8 @@ Cividis, made for color-blind readers: slate blue-gray at the ground, through ol
 
 **Where the colors come from:** Matplotlib 'cividis' (Nunez, Anderton and Renslow 2018, PLoS ONE), designed to read the same with color-vision deficiency; sampled from 0.35 to 0.98.
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

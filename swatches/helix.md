@@ -4,6 +4,8 @@ Green's cubehelix: dark green at the ground, through olive, rose and orchid to l
 
 **Where the colors come from:** Cubehelix (D. A. Green 2011, arXiv 1108.5083), matplotlib's 'cubehelix' sampled from 0.30 to 0.88 (no black or white ends).
 
+**Category:** [Scientific color maps](../README.md#scientific-color-maps)
+
 [All swatches](../README.md)
 
 ## Forward

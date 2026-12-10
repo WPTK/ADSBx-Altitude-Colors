@@ -4,6 +4,8 @@ The temper colors of hot iron: dark red at the ground, through red and orange to
 
 **Where the colors come from:** Wikipedia Red heat (Chapman's table: dark red, cherry red, light cherry red, orange, yellow). Wikipedia List of colors has no cherry red, so: Dark red #8B0000, Red #FF0000, Orange #FF8000, Yellow (Munsell) #EFCC00.
 
+**Category:** [Science and materials](../README.md#science-and-materials)
+
 [All swatches](../README.md)
 
 ## Forward
