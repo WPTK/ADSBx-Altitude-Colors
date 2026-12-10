@@ -1,8 +1,8 @@
 # Lagoon
 
-**Color-blind friendly**
+Blue water at the ground, through turquoise to the sand of the shallows at cruise.
 
-Deep blue low down, through teal and sea green to lemon yellow at cruise.
+**Where the colors come from:** National Geographic Lagoon: shallow atoll lagoons are light blue over pale sand. Wikipedia: Blue (Crayola) #1F75FE, Turquoise #40E0D0, Sand #C2B280.
 
 [All swatches](../README.md)
 
@@ -10,31 +10,33 @@ Deep blue low down, through teal and sea green to lemon yellow at cruise.
 
 <img src="../images/swatches/lagoon.png" alt="Lagoon" width="720">
 
-[Download lagoon.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAALGq-ACgIgsEARgCQvABkC5q4AJYAqLQAyBCyrgEYO7ykAWhbxJsBrnfLkQH0ktKFAjqs2HgCgMTeaAMg8-ko)
+[Download lagoon.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAH3X-ABQAiP8AKACd_wBGALL_AGQAw_0AlgDS9gDIANvqARgk4NoBaFPfxwGuc920AfSO2KMCOqXRlAKAtMiLAtC-voQDIMKygA)
 
 ## Reverse
 
 <img src="../images/swatches/lagoon_reverse.png" alt="Lagoon reversed" width="720">
 
-[Download lagoon_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA8-koACjE3mgARqzYeABkktKFAJZ3y5EAyFvEmwEYO7ykAWgQsq4BrgCotAH0C5q4AjoAkLwCgAiCwQMgLGq-)
+[Download lagoon_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/lagoon_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAwrKAABS-voQAKLTIiwBGpdGUAGSO2KMAlnPdtADIU9_HARgk4NoBaADb6gGuANL2AfQAw_0COgCy_wKAAJ3_AtAAiP8DIB91_g)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#2c6abe` | `#f3e928` |
-| 2,000 ft | `#0882c1` | `#c4de68` |
-| 3,500 ft | `#0090bc` | `#acd878` |
-| 5,000 ft | `#0b9ab8` | `#92d285` |
-| 7,500 ft | `#00a8b4` | `#77cb91` |
-| 10,000 ft | `#10b2ae` | `#5bc49b` |
-| 14,000 ft | `#3bbca4` | `#3bbca4` |
-| 18,000 ft | `#5bc49b` | `#10b2ae` |
-| 21,500 ft | `#77cb91` | `#00a8b4` |
-| 25,000 ft | `#92d285` | `#0b9ab8` |
-| 28,500 ft | `#acd878` | `#0090bc` |
-| 32,000 ft | `#c4de68` | `#0882c1` |
-| 40,000 ft | `#f3e928` | `#2c6abe` |
+| 0 ft | `#1f75fe` | `#c2b280` |
+| 1,000 ft | `#0088ff` | `#bebe84` |
+| 2,000 ft | `#009dff` | `#b4c88b` |
+| 3,500 ft | `#00b2ff` | `#a5d194` |
+| 5,000 ft | `#00c3fd` | `#8ed8a3` |
+| 7,500 ft | `#00d2f6` | `#73ddb4` |
+| 10,000 ft | `#00dbea` | `#53dfc7` |
+| 14,000 ft | `#24e0da` | `#24e0da` |
+| 18,000 ft | `#53dfc7` | `#00dbea` |
+| 21,500 ft | `#73ddb4` | `#00d2f6` |
+| 25,000 ft | `#8ed8a3` | `#00c3fd` |
+| 28,500 ft | `#a5d194` | `#00b2ff` |
+| 32,000 ft | `#b4c88b` | `#009dff` |
+| 36,000 ft | `#bebe84` | `#0088ff` |
+| 40,000 ft | `#c2b280` | `#1f75fe` |
 
 ## On the map
 

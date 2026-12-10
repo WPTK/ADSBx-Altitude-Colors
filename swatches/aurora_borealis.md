@@ -1,6 +1,8 @@
 # Aurora borealis
 
-Green and teal near the ground, through sky blue and violet to pink at cruise, like the northern lights.
+The aurora's emission lines: nitrogen violet at the ground, oxygen green in the middle, oxygen red at cruise.
+
+**Where the colors come from:** NOAA SWPC aurora tutorial: violet lower border (nitrogen, 427.8 nm), green oxygen 557.7 nm, red oxygen 630.0 nm at the top. Colors computed from the three wavelengths (CIE 1931 to sRGB, coloraide); the blend between them is computed.
 
 [All swatches](../README.md)
 
@@ -8,31 +10,33 @@ Green and teal near the ground, through sky blue and violet to pink at cruise, l
 
 <img src="../images/swatches/aurora_borealis.png" alt="Aurora borealis" width="720">
 
-[Download aurora_borealis.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/aurora_borealis.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAQKVMABQfpngAKA2mkQBGAKaqAGQNpb0AyA2i9wEYYJz-AWiFmP4B9MCM_gI63oP6AoD6fO0C0P-MzwMg_pu9)
+[Download aurora_borealis.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/aurora_borealis.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAiAD_ABRZd_8AKACp_wBGAMz9AGQA5eoAlgD5ywDIAP-KARiS_wABaNrrAAGu_tUAAfT_vwwCOv-qRAKA_4xFAtD_YD8DIP8ARQ)
 
 ## Reverse
 
 <img src="../images/swatches/aurora_borealis_reverse.png" alt="Aurora borealis reversed" width="720">
 
-[Download aurora_borealis_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/aurora_borealis_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA_pu9ABT_jM8AKPp87QBG3oP6AGTAjP4AyIWY_gEYYJz-AWgNovcB9A2lvQI6AKaqAoANppEC0B-meAMgQKVM)
+[Download aurora_borealis_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/aurora_borealis_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA_wBFABT_YD8AKP-MRQBG_6pEAGT_vwwAlv7VAADI2usAARiS_wABaAD_igGuAPnLAfQA5eoCOgDM_QKAAKn_AtBZd_8DIIgA_w)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#40a54c` | `#fe9bbd` |
-| 1,000 ft | `#1fa678` | `#ff8ccf` |
-| 2,000 ft | `#0da691` | `#fa7ced` |
-| 3,500 ft | `#00a6aa` | `#de83fa` |
-| 5,000 ft | `#0da5bd` | `#c08cfe` |
-| 10,000 ft | `#0da2f7` | `#8598fe` |
-| 14,000 ft | `#609cfe` | `#609cfe` |
-| 18,000 ft | `#8598fe` | `#0da2f7` |
-| 25,000 ft | `#c08cfe` | `#0da5bd` |
-| 28,500 ft | `#de83fa` | `#00a6aa` |
-| 32,000 ft | `#fa7ced` | `#0da691` |
-| 36,000 ft | `#ff8ccf` | `#1fa678` |
-| 40,000 ft | `#fe9bbd` | `#40a54c` |
+| 0 ft | `#8800ff` | `#ff0045` |
+| 1,000 ft | `#5977ff` | `#ff603f` |
+| 2,000 ft | `#00a9ff` | `#ff8c45` |
+| 3,500 ft | `#00ccfd` | `#ffaa44` |
+| 5,000 ft | `#00e5ea` | `#ffbf0c` |
+| 7,500 ft | `#00f9cb` | `#fed500` |
+| 10,000 ft | `#00ff8a` | `#daeb00` |
+| 14,000 ft | `#92ff00` | `#92ff00` |
+| 18,000 ft | `#daeb00` | `#00ff8a` |
+| 21,500 ft | `#fed500` | `#00f9cb` |
+| 25,000 ft | `#ffbf0c` | `#00e5ea` |
+| 28,500 ft | `#ffaa44` | `#00ccfd` |
+| 32,000 ft | `#ff8c45` | `#00a9ff` |
+| 36,000 ft | `#ff603f` | `#5977ff` |
+| 40,000 ft | `#ff0045` | `#8800ff` |
 
 ## On the map
 

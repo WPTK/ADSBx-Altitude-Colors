@@ -87,7 +87,7 @@ a:hover { text-decoration-thickness: 2px; }
 @media (min-width: 40rem) {
   .pick { grid-template-columns: 13rem 1fr; align-items: baseline; }
   .pick ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .pick:first-of-type li { grid-column: 1 / -1; }
+  .pick:first-of-type li:only-child { grid-column: 1 / -1; }
 }
 .direction-tip { margin: .75rem 0 0; padding-block-start: 1.25rem; border-block-start: 1px solid var(--line); }
 
@@ -102,10 +102,10 @@ a:hover { text-decoration-thickness: 2px; }
 
 .index {
   list-style: none; margin: 0 0 1rem; padding: 0;
-  display: grid; gap: 1rem 1.25rem;
+  display: grid; gap: .625rem 1.25rem;
   grid-template-columns: repeat(auto-fill, minmax(min(8.5rem, 100%), 1fr));
 }
-.index a { display: grid; gap: .25rem; text-decoration: none; font-size: .875rem; align-content: end; height: 100%; }
+.index a { display: grid; gap: .25rem; text-decoration: none; font-size: .875rem; line-height: 1.3; align-content: end; height: 100%; }
 .index a:hover .index-name { text-decoration: underline; }
 
 .swatch { padding-block: 3.5rem; border-block-end: 1px solid var(--line); }

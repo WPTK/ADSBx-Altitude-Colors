@@ -1,6 +1,8 @@
 # NEXRAD radar
 
-Weather-radar order: cyan and green low down, through yellow and orange to pink at cruise.
+The National Weather Service radar reflectivity scale, 5 to 70 dBZ: cyan and blue at the ground, through three greens, yellow, gold and orange, three reds, then magenta and purple at cruise.
+
+**Where the colors come from:** MetPy NWSReflectivity color table (NWS RIDGE scale), one stop per 5 dBZ bin; the 75 dBZ bin (black in MetPy, white on some NWS displays) is left out.
 
 [All swatches](../README.md)
 
@@ -8,31 +10,32 @@ Weather-radar order: cyan and green low down, through yellow and orange to pink 
 
 <img src="../images/swatches/nexrad_radar.png" alt="NEXRAD radar" width="720">
 
-[Download nexrad_radar.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/nexrad_radar.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAADaLEACgOrqYARgC1kQBkD7t3AJZgu0oAyIy4DQEYtrAAAWjSqQ4BruuiLwH0_pxUAjr_oIUCgP6lpwMg_q3l)
+[Download nexrad_radar.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/nexrad_radar.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAAOzsABYBoPYALQAA9gBNAP8AAHMAyAAAqQCQAADt__8AAUPnwAABk_-QAAHe_wAAAirWAAACdcAAAALK_wD_AyCZVck)
 
 ## Reverse
 
 <img src="../images/swatches/nexrad_radar_reverse.png" alt="NEXRAD radar reversed" width="720">
 
-[Download nexrad_radar_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/nexrad_radar_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA_q3lACj-pacARv-ghQBk_pxUAJbroi8AyNKpDgEYtrAAAWiMuA0BrmC7SgH0D7t3AjoAtZECgA6upgMgDaLE)
+[Download nexrad_radar_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/nexrad_radar_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAmVXJABb_AP8ALcAAAABN1gAAAHP_AAAAqf-QAADt58AAAUP__wABkwCQAAHeAMgAAioA_wACdQAA9gLKAaD2AyAA7Ow)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#0da2c4` | `#feade5` |
-| 2,000 ft | `#0eaea6` | `#fea5a7` |
-| 3,500 ft | `#00b591` | `#ffa085` |
-| 5,000 ft | `#0fbb77` | `#fe9c54` |
-| 7,500 ft | `#60bb4a` | `#eba22f` |
-| 10,000 ft | `#8cb80d` | `#d2a90e` |
-| 14,000 ft | `#b6b000` | `#b6b000` |
-| 18,000 ft | `#d2a90e` | `#8cb80d` |
-| 21,500 ft | `#eba22f` | `#60bb4a` |
-| 25,000 ft | `#fe9c54` | `#0fbb77` |
-| 28,500 ft | `#ffa085` | `#00b591` |
-| 32,000 ft | `#fea5a7` | `#0eaea6` |
-| 40,000 ft | `#feade5` | `#0da2c4` |
+| 0 ft | `#00ecec` | `#9955c9` |
+| 1,100 ft | `#01a0f6` | `#ff00ff` |
+| 2,250 ft | `#0000f6` | `#c00000` |
+| 3,850 ft | `#00ff00` | `#d60000` |
+| 5,750 ft | `#00c800` | `#ff0000` |
+| 8,450 ft | `#009000` | `#ff9000` |
+| 11,850 ft | `#ffff00` | `#e7c000` |
+| 16,150 ft | `#e7c000` | `#ffff00` |
+| 20,150 ft | `#ff9000` | `#009000` |
+| 23,900 ft | `#ff0000` | `#00c800` |
+| 27,700 ft | `#d60000` | `#00ff00` |
+| 31,450 ft | `#c00000` | `#0000f6` |
+| 35,700 ft | `#ff00ff` | `#01a0f6` |
+| 40,000 ft | `#9955c9` | `#00ecec` |
 
 ## On the map
 
