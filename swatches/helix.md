@@ -1,6 +1,8 @@
 # Helix
 
-A full turn of the color wheel: dusky violet at the ground through pink, coral, gold and green to pale aqua at cruise, getting steadily lighter all the way up.
+Green's cubehelix: dark green at the ground, through olive, rose and orchid to lilac and pale blue at cruise.
+
+**Where the colors come from:** Cubehelix (D. A. Green 2011, arXiv 1108.5083), matplotlib's 'cubehelix' sampled from 0.30 to 0.88 (no black or white ends).
 
 [All swatches](../README.md)
 
@@ -8,33 +10,33 @@ A full turn of the color wheel: dusky violet at the ground through pink, coral, 
 
 <img src="../images/swatches/helix.png" alt="Helix" width="720">
 
-[Download helix.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/helix.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAkGGrABSlc7YAKLZ-vABGzIS4AGTfh6wAlvSMkwDI_pR3ARj-pFABaO65NAGuztBFAfSe5HYCOmfxrQKARPfbAtBt9voDIKvw_w)
+[Download helix.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/helix.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAHmVCABQvcTcAKEl4MABGZnowAGSHejoAlqR5TADIvnlqARjOfYwBaNSFrAGu05LLAfTNouACOsa27gKAwcrzAtDD2vIDIMzp7w)
 
 ## Reverse
 
 <img src="../images/swatches/helix_reverse.png" alt="Helix reversed" width="720">
 
-[Download helix_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/helix_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAq_D_ABRt9voAKET32wBGZ_GtAGSe5HYAls7QRQDI7rk0ARj-pFABaP6UdwGu9IyTAfTfh6wCOsyEuAKAtn68AtClc7YDIJBhqw)
+[Download helix_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/helix_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAzOnvABTD2vIAKMHK8wBGxrbuAGTNouAAltOSywDI1IWsARjOfYwBaL55agGupHlMAfSHejoCOmZ6MAKASXgwAtAvcTcDIB5lQg)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#9061ab` | `#abf0ff` |
-| 1,000 ft | `#a573b6` | `#6df6fa` |
-| 2,000 ft | `#b67ebc` | `#44f7db` |
-| 3,500 ft | `#cc84b8` | `#67f1ad` |
-| 5,000 ft | `#df87ac` | `#9ee476` |
-| 7,500 ft | `#f48c93` | `#ced045` |
-| 10,000 ft | `#fe9477` | `#eeb934` |
-| 14,000 ft | `#fea450` | `#fea450` |
-| 18,000 ft | `#eeb934` | `#fe9477` |
-| 21,500 ft | `#ced045` | `#f48c93` |
-| 25,000 ft | `#9ee476` | `#df87ac` |
-| 28,500 ft | `#67f1ad` | `#cc84b8` |
-| 32,000 ft | `#44f7db` | `#b67ebc` |
-| 36,000 ft | `#6df6fa` | `#a573b6` |
-| 40,000 ft | `#abf0ff` | `#9061ab` |
+| 0 ft | `#1e6542` | `#cce9ef` |
+| 1,000 ft | `#2f7137` | `#c3daf2` |
+| 2,000 ft | `#497830` | `#c1caf3` |
+| 3,500 ft | `#667a30` | `#c6b6ee` |
+| 5,000 ft | `#877a3a` | `#cda2e0` |
+| 7,500 ft | `#a4794c` | `#d392cb` |
+| 10,000 ft | `#be796a` | `#d485ac` |
+| 14,000 ft | `#ce7d8c` | `#ce7d8c` |
+| 18,000 ft | `#d485ac` | `#be796a` |
+| 21,500 ft | `#d392cb` | `#a4794c` |
+| 25,000 ft | `#cda2e0` | `#877a3a` |
+| 28,500 ft | `#c6b6ee` | `#667a30` |
+| 32,000 ft | `#c1caf3` | `#497830` |
+| 36,000 ft | `#c3daf2` | `#2f7137` |
+| 40,000 ft | `#cce9ef` | `#1e6542` |
 
 ## On the map
 

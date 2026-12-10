@@ -1,6 +1,8 @@
 # Dusk
 
-The original map-tested ramp: blue at the ground, through violet and rose to coral and soft gold at cruise.
+Red at the ground, through orange and pink to blue at cruise: the dusk sky from the horizon up.
+
+**Where the colors come from:** Wikipedia Sunset (red and orange at the horizon) and Belt of Venus (pink band above, blue overhead). Wikipedia List of colors: Red (Pantone) #ED2939, Orange #FF8000, Pink #FF80C0, Blue (Crayola) #1F75FE.
 
 [All swatches](../README.md)
 
@@ -8,29 +10,33 @@ The original map-tested ramp: blue at the ground, through violet and rose to cor
 
 <img src="../images/swatches/dusk.png" alt="Dusk" width="720">
 
-[Download dusk.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/dusk.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAUIb9ACiXcf0AZNFc6ACW51zLAMjxY7MBGPpumgFo_nqHAa7_iHkB9P6XbgKA-7VhAyDs1Hc)
+[Download dusk.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/dusk.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA7Sk5ABTxPR8AKPZVAABG-3IAAGT_gikAlv-AUgDI_35vARj_fYoBaP9-pwGu-4HJAfTlgOMCOsV99wKAnXr_AtBud_8DIB91_g)
 
 ## Reverse
 
 <img src="../images/swatches/dusk_reverse.png" alt="Dusk reversed" width="720">
 
-[Download dusk_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/dusk_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA7NR3ACj7tWEAZP6XbgCW_4h5AMj-eocBGPpumgFo8WOzAa7nXMsB9NFc6AKAl3H9AyBQhv0)
+[Download dusk_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/dusk_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAH3X-ABRud_8AKJ16_wBGxX33AGTlgOMAlvuByQDI_36nARj_fYoBaP9-bwGu_4BSAfT_gikCOvtyAAKA9lUAAtDxPR8DIO0pOQ)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#5086fd` | `#ecd477` |
-| 2,000 ft | `#9771fd` | `#fbb561` |
-| 5,000 ft | `#d15ce8` | `#fe976e` |
-| 7,500 ft | `#e75ccb` | `#ff8879` |
-| 10,000 ft | `#f163b3` | `#fe7a87` |
-| 14,000 ft | `#fa6e9a` | `#fa6e9a` |
-| 18,000 ft | `#fe7a87` | `#f163b3` |
-| 21,500 ft | `#ff8879` | `#e75ccb` |
-| 25,000 ft | `#fe976e` | `#d15ce8` |
-| 32,000 ft | `#fbb561` | `#9771fd` |
-| 40,000 ft | `#ecd477` | `#5086fd` |
+| 0 ft | `#ed2939` | `#1f75fe` |
+| 1,000 ft | `#f13d1f` | `#6e77ff` |
+| 2,000 ft | `#f65500` | `#9d7aff` |
+| 3,500 ft | `#fb7200` | `#c57df7` |
+| 5,000 ft | `#ff8229` | `#e580e3` |
+| 7,500 ft | `#ff8052` | `#fb81c9` |
+| 10,000 ft | `#ff7e6f` | `#ff7ea7` |
+| 14,000 ft | `#ff7d8a` | `#ff7d8a` |
+| 18,000 ft | `#ff7ea7` | `#ff7e6f` |
+| 21,500 ft | `#fb81c9` | `#ff8052` |
+| 25,000 ft | `#e580e3` | `#ff8229` |
+| 28,500 ft | `#c57df7` | `#fb7200` |
+| 32,000 ft | `#9d7aff` | `#f65500` |
+| 36,000 ft | `#6e77ff` | `#f13d1f` |
+| 40,000 ft | `#1f75fe` | `#ed2939` |
 
 ## On the map
 

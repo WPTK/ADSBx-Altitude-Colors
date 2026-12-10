@@ -5,63 +5,63 @@
   "stops": [
     {
       "altitude": 0,
-      "color": "#0a90e2"
+      "color": "#766ec8"
     },
     {
       "altitude": 1000,
-      "color": "#4388f3"
+      "color": "#8e61ca"
     },
     {
       "altitude": 2000,
-      "color": "#6480fd"
+      "color": "#aa51c3"
     },
     {
       "altitude": 3500,
-      "color": "#8877ff"
+      "color": "#c63cb0"
     },
     {
       "altitude": 5000,
-      "color": "#a270fd"
+      "color": "#dc279b"
     },
     {
       "altitude": 7500,
-      "color": "#c65efe"
+      "color": "#f00486"
     },
     {
       "altitude": 10000,
-      "color": "#e34bf6"
+      "color": "#ff1b8b"
     },
     {
       "altitude": 14000,
-      "color": "#f751d6"
+      "color": "#fc41b2"
     },
     {
       "altitude": 18000,
-      "color": "#fe63b9"
+      "color": "#ef5bd6"
     },
     {
       "altitude": 21500,
-      "color": "#ff76a2"
+      "color": "#dc75f7"
     },
     {
       "altitude": 25000,
-      "color": "#fe8892"
+      "color": "#c48dff"
     },
     {
       "altitude": 28500,
-      "color": "#ff9687"
+      "color": "#afa1ff"
     },
     {
       "altitude": 32000,
-      "color": "#fea581"
+      "color": "#9db0ff"
     },
     {
       "altitude": 36000,
-      "color": "#f8b686"
+      "color": "#8bbeff"
     },
     {
       "altitude": 40000,
-      "color": "#f0c594"
+      "color": "#87cefa"
     }
   ]
 }

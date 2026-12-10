@@ -1,6 +1,8 @@
 # Ember
 
-Raspberry and red near the ground, through orange and gold to pale lime at cruise, like a fire cooling.
+The temper colors of hot iron: dark red at the ground, through red and orange to yellow at cruise.
+
+**Where the colors come from:** Wikipedia Red heat (Chapman's table: dark red, cherry red, light cherry red, orange, yellow). Wikipedia List of colors has no cherry red, so: Dark red #8B0000, Red #FF0000, Orange #FF8000, Yellow (Munsell) #EFCC00.
 
 [All swatches](../README.md)
 
@@ -8,33 +10,33 @@ Raspberry and red near the ground, through orange and gold to pale lime at cruis
 
 <img src="../images/swatches/ember.png" alt="Ember" width="720">
 
-[Download ember.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAsFaZABTDTIkAKNJEdgBG4j9aAGTrQj8AluxXHQDI52sKARjhfwYBaN2PDAGu254AAfTXrw8COtHAKwKAydFHAtDB4XMDIMLsog)
+[Download ember.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAiwAAABSmAAAAKMEAAABG2wAAAGT1AAAAlv8vDgDI_08LARj_ZgoBaP95CAGu_4kAAfT_mQACOv6nAAKA-rQAAtD1wQADIO_MAA)
 
 ## Reverse
 
 <img src="../images/swatches/ember_reverse.png" alt="Ember reversed" width="720">
 
-[Download ember_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAwuyiABTB4XMAKMnRRwBG0cArAGTXrw8AltueAADI3Y8MARjhfwYBaOdrCgGu7FcdAfTrQj8COuI_WgKA0kR2AtDDTIkDILBWmQ)
+[Download ember_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/ember_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA78wAABT1wQAAKPq0AABG_qcAAGT_mQAAlv-JAADI_3kIARj_ZgoBaP9PCwGu_y8OAfT1AAACOtsAAAKAwQAAAtCmAAADIIsAAA)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#b05699` | `#c2eca2` |
-| 1,000 ft | `#c34c89` | `#c1e173` |
-| 2,000 ft | `#d24476` | `#c9d147` |
-| 3,500 ft | `#e23f5a` | `#d1c02b` |
-| 5,000 ft | `#eb423f` | `#d7af0f` |
-| 7,500 ft | `#ec571d` | `#db9e00` |
-| 10,000 ft | `#e76b0a` | `#dd8f0c` |
-| 14,000 ft | `#e17f06` | `#e17f06` |
-| 18,000 ft | `#dd8f0c` | `#e76b0a` |
-| 21,500 ft | `#db9e00` | `#ec571d` |
-| 25,000 ft | `#d7af0f` | `#eb423f` |
-| 28,500 ft | `#d1c02b` | `#e23f5a` |
-| 32,000 ft | `#c9d147` | `#d24476` |
-| 36,000 ft | `#c1e173` | `#c34c89` |
-| 40,000 ft | `#c2eca2` | `#b05699` |
+| 0 ft | `#8b0000` | `#efcc00` |
+| 1,000 ft | `#a60000` | `#f5c100` |
+| 2,000 ft | `#c10000` | `#fab400` |
+| 3,500 ft | `#db0000` | `#fea700` |
+| 5,000 ft | `#f50000` | `#ff9900` |
+| 7,500 ft | `#ff2f0e` | `#ff8900` |
+| 10,000 ft | `#ff4f0b` | `#ff7908` |
+| 14,000 ft | `#ff660a` | `#ff660a` |
+| 18,000 ft | `#ff7908` | `#ff4f0b` |
+| 21,500 ft | `#ff8900` | `#ff2f0e` |
+| 25,000 ft | `#ff9900` | `#f50000` |
+| 28,500 ft | `#fea700` | `#db0000` |
+| 32,000 ft | `#fab400` | `#c10000` |
+| 36,000 ft | `#f5c100` | `#a60000` |
+| 40,000 ft | `#efcc00` | `#8b0000` |
 
 ## On the map
 

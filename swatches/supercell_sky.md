@@ -1,8 +1,8 @@
 # Supercell sky
 
-**Color-blind friendly**
+Storm blue at the ground, through blue-green and yellow-green to the gold of a low sun at cruise.
 
-Blue near the ground, through teal and green to warm gold and pale peach at cruise.
+**Where the colors come from:** NSSL hail FAQ and Bohren (1993): storm light is bluish, turns blue-green to yellow-green near hail, and a low sun adds gold. Wikipedia List of colors: Blue (NCS) #0087BD, Yellow-green #9ACD32, Orange-yellow #F5BD1F.
 
 [All swatches](../README.md)
 
@@ -10,32 +10,33 @@ Blue near the ground, through teal and green to warm gold and pale peach at crui
 
 <img src="../images/swatches/supercell_sky.png" alt="Supercell sky" width="720">
 
-[Download supercell_sky.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/supercell_sky.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAMmrWABQXgssAKAuSwwBGAKK5AGQOrbAAlkS2oQDIYryWAWicxn4BrrXJcgH0zstjAjrozUkCgP7ONQLQ_9Z-AyD_3qA)
+[Download supercell_sky.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/supercell_sky.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAAIe9ABQAlb4AKACfuABGAKixAGQAsakAlgC6oADIAMORARgQyXsBaFnNZAGuf85LAfSezS4COrfKAAKAz8YAAtDlwQADIPW9Hw)
 
 ## Reverse
 
 <img src="../images/swatches/supercell_sky_reverse.png" alt="Supercell sky reversed" width="720">
 
-[Download supercell_sky_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/supercell_sky_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA_96gABT_1n4AKP7ONQBG6M1JAGTOy2MAlrXJcgDInMZ-AWhivJYBrkS2oQH0Dq2wAjoAorkCgAuSwwLQF4LLAyAyatY)
+[Download supercell_sky_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/supercell_sky_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA9b0fABTlwQAAKM_GAABGt8oAAGSezS4Aln_OSwDIWc1kARgQyXsBaADDkQGuALqgAfQAsakCOgCosQKAAJ-4AtAAlb4DIACHvQ)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#326ad6` | `#ffdea0` |
-| 1,000 ft | `#1782cb` | `#ffd67e` |
-| 2,000 ft | `#0b92c3` | `#fece35` |
-| 3,500 ft | `#00a2b9` | `#e8cd49` |
-| 5,000 ft | `#0eadb0` | `#cecb63` |
-| 7,500 ft | `#44b6a1` | `#b5c972` |
-| 10,000 ft | `#62bc96` | `#9cc67e` |
-| 18,000 ft | `#9cc67e` | `#62bc96` |
-| 21,500 ft | `#b5c972` | `#44b6a1` |
-| 25,000 ft | `#cecb63` | `#0eadb0` |
-| 28,500 ft | `#e8cd49` | `#00a2b9` |
-| 32,000 ft | `#fece35` | `#0b92c3` |
-| 36,000 ft | `#ffd67e` | `#1782cb` |
-| 40,000 ft | `#ffdea0` | `#326ad6` |
+| 0 ft | `#0087bd` | `#f5bd1f` |
+| 1,000 ft | `#0095be` | `#e5c100` |
+| 2,000 ft | `#009fb8` | `#cfc600` |
+| 3,500 ft | `#00a8b1` | `#b7ca00` |
+| 5,000 ft | `#00b1a9` | `#9ecd2e` |
+| 7,500 ft | `#00baa0` | `#7fce4b` |
+| 10,000 ft | `#00c391` | `#59cd64` |
+| 14,000 ft | `#10c97b` | `#10c97b` |
+| 18,000 ft | `#59cd64` | `#00c391` |
+| 21,500 ft | `#7fce4b` | `#00baa0` |
+| 25,000 ft | `#9ecd2e` | `#00b1a9` |
+| 28,500 ft | `#b7ca00` | `#00a8b1` |
+| 32,000 ft | `#cfc600` | `#009fb8` |
+| 36,000 ft | `#e5c100` | `#0095be` |
+| 40,000 ft | `#f5bd1f` | `#0087bd` |
 
 ## On the map
 

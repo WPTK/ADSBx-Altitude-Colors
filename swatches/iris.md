@@ -1,6 +1,8 @@
 # Iris
 
-Crimson and magenta near the ground, through violet and sky blue to bright mint at cruise.
+The bearded iris: blue iris at the ground, through blue-violet and lavender to the yellow of the beard at cruise.
+
+**Where the colors come from:** RHS Iris germanica: bluish-violet petals, yellow beards. Pantone Blue Iris 18-3943 #5A5B9F (Color of the Year 2008); Wikipedia List of colors: Blue-violet #8A2BE2, Lavender (floral) #B57EDC, Yellow (Munsell) #EFCC00.
 
 [All swatches](../README.md)
 
@@ -8,33 +10,33 @@ Crimson and magenta near the ground, through violet and sky blue to bright mint 
 
 <img src="../images/swatches/iris.png" alt="Iris" width="720">
 
-[Download iris.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/iris.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA1BA5ABTXAHkAKNEXqwBGwjfdAGSyTP0Alpd1_wDIiIr-ARh6nf4BaG-s_gGuZbv-AfRayv4COj_a_wKAF-n6AtBF9uoDIH__1w)
+[Download iris.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/iris.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAWlufABRjTb4AKHg22QBGkz7fAGSfYNkAlrF72gDI0oTYARjvhsMBaP-JqAGu_5CQAfT_m30COv-kZwKA_61FAtD_uxoDIO_MAA)
 
 ## Reverse
 
 <img src="../images/swatches/iris_reverse.png" alt="Iris reversed" width="720">
 
-[Download iris_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/iris_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAf__XABRF9uoAKBfp-gBGP9r_AGRayv4AlmW7_gDIb6z-ARh6nf4BaIiK_gGul3X_AfSyTP0COsI33QKA0RerAtDXAHkDINQQOQ)
+[Download iris_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/iris_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAA78wAABT_uxoAKP-tRQBG_6RnAGT_m30Alv-QkADI_4moARjvhsMBaNKE2AGusXvaAfSfYNkCOpM-3wKAeDbZAtBjTb4DIFpbnw)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#d41039` | `#7fffd7` |
-| 1,000 ft | `#d70079` | `#45f6ea` |
-| 2,000 ft | `#d117ab` | `#17e9fa` |
-| 3,500 ft | `#c237dd` | `#3fdaff` |
-| 5,000 ft | `#b24cfd` | `#5acafe` |
-| 7,500 ft | `#9775ff` | `#65bbfe` |
-| 10,000 ft | `#888afe` | `#6facfe` |
-| 14,000 ft | `#7a9dfe` | `#7a9dfe` |
-| 18,000 ft | `#6facfe` | `#888afe` |
-| 21,500 ft | `#65bbfe` | `#9775ff` |
-| 25,000 ft | `#5acafe` | `#b24cfd` |
-| 28,500 ft | `#3fdaff` | `#c237dd` |
-| 32,000 ft | `#17e9fa` | `#d117ab` |
-| 36,000 ft | `#45f6ea` | `#d70079` |
-| 40,000 ft | `#7fffd7` | `#d41039` |
+| 0 ft | `#5a5b9f` | `#efcc00` |
+| 1,000 ft | `#634dbe` | `#ffbb1a` |
+| 2,000 ft | `#7836d9` | `#ffad45` |
+| 3,500 ft | `#933edf` | `#ffa467` |
+| 5,000 ft | `#9f60d9` | `#ff9b7d` |
+| 7,500 ft | `#b17bda` | `#ff9090` |
+| 10,000 ft | `#d284d8` | `#ff89a8` |
+| 14,000 ft | `#ef86c3` | `#ef86c3` |
+| 18,000 ft | `#ff89a8` | `#d284d8` |
+| 21,500 ft | `#ff9090` | `#b17bda` |
+| 25,000 ft | `#ff9b7d` | `#9f60d9` |
+| 28,500 ft | `#ffa467` | `#933edf` |
+| 32,000 ft | `#ffad45` | `#7836d9` |
+| 36,000 ft | `#ffbb1a` | `#634dbe` |
+| 40,000 ft | `#efcc00` | `#5a5b9f` |
 
 ## On the map
 

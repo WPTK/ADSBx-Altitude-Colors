@@ -1,6 +1,8 @@
 # Warming stripes
 
-Rust and crimson low down, through magenta and violet to icy blue at cruise.
+Ed Hawkins' warming-stripes colors: deepest red at the ground, through the reds to near-white, then the blues to deep navy at cruise (warm low, cold high, as the air is).
+
+**Where the colors come from:** ColorBrewer 9-class Reds and Blues, the 8 most saturated of each (Hawkins' scale); 15 of the 16, the palest blue #DEEBF7 left out to fit 15 stops.
 
 [All swatches](../README.md)
 
@@ -8,29 +10,33 @@ Rust and crimson low down, through magenta and violet to icy blue at cruise.
 
 <img src="../images/swatches/warming_stripes.png" alt="Warming stripes" width="720">
 
-[Download warming_stripes.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/warming_stripes.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAuFxPACjRSGcAZOA-mQCW4j6-AMjeRt0BGM1h9gFounz-Aa6pkv8B9Juk_gKAiML-AyB13v4)
+[Download warming_stripes.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/warming_stripes.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAZwANABSlDxUAKMsYHQBG7zssAGT7akoAlvyScgDI_LuhARj-4NIBaMbb7wGunsrhAfRrrtYCOkKSxgKAIXG1AtAIUZwDIAgwaw)
 
 ## Reverse
 
 <img src="../images/swatches/warming_stripes_reverse.png" alt="Warming stripes reversed" width="720">
 
-[Download warming_stripes_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/warming_stripes_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAdd7-ACiIwv4AZJuk_gCWqZL_AMi6fP4BGM1h9gFo3kbdAa7iPr4B9OA-mQKA0UhnAyC4XE8)
+[Download warming_stripes_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/warming_stripes_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAACDBrABQIUZwAKCFxtQBGQpLGAGRrrtYAlp7K4QDIxtvvARj-4NIBaPy7oQGu_JJyAfT7akoCOu87LAKAyxgdAtClDxUDIGcADQ)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#b85c4f` | `#75defe` |
-| 2,000 ft | `#d14867` | `#88c2fe` |
-| 5,000 ft | `#e03e99` | `#9ba4fe` |
-| 7,500 ft | `#e23ebe` | `#a992ff` |
-| 10,000 ft | `#de46dd` | `#ba7cfe` |
-| 14,000 ft | `#cd61f6` | `#cd61f6` |
-| 18,000 ft | `#ba7cfe` | `#de46dd` |
-| 21,500 ft | `#a992ff` | `#e23ebe` |
-| 25,000 ft | `#9ba4fe` | `#e03e99` |
-| 32,000 ft | `#88c2fe` | `#d14867` |
-| 40,000 ft | `#75defe` | `#b85c4f` |
+| 0 ft | `#67000d` | `#08306b` |
+| 1,000 ft | `#a50f15` | `#08519c` |
+| 2,000 ft | `#cb181d` | `#2171b5` |
+| 3,500 ft | `#ef3b2c` | `#4292c6` |
+| 5,000 ft | `#fb6a4a` | `#6baed6` |
+| 7,500 ft | `#fc9272` | `#9ecae1` |
+| 10,000 ft | `#fcbba1` | `#c6dbef` |
+| 14,000 ft | `#fee0d2` | `#fee0d2` |
+| 18,000 ft | `#c6dbef` | `#fcbba1` |
+| 21,500 ft | `#9ecae1` | `#fc9272` |
+| 25,000 ft | `#6baed6` | `#fb6a4a` |
+| 28,500 ft | `#4292c6` | `#ef3b2c` |
+| 32,000 ft | `#2171b5` | `#cb181d` |
+| 36,000 ft | `#08519c` | `#a50f15` |
+| 40,000 ft | `#08306b` | `#67000d` |
 
 ## On the map
 

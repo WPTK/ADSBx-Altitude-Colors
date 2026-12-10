@@ -1,6 +1,8 @@
 # Brick to mint
 
-Brick red near the ground, through orange and mustard to lime and mint at cruise.
+Brick red at the ground, through orange, gold and yellow-green to mint at cruise.
+
+**Where the colors come from:** Wikipedia brick red #CB4154 and mint #3EB489; between them CSS named colors darkorange, gold, yellowgreen.
 
 [All swatches](../README.md)
 
@@ -8,32 +10,33 @@ Brick red near the ground, through orange and mustard to lime and mint at cruise
 
 <img src="../images/swatches/brick_to_mint.png" alt="Brick to mint" width="720">
 
-[Download brick_to_mint.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAvlRqABTLT1MAKNJQOwBG0lwgAGTPaQgAlsl6AADIxIcKAWi6pA0BrrKzDgH0o8QvAjqT02ICgIrgjALQiuuxAyCY89A)
+[Download brick_to_mint.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAy0FUABTaT0sAKOZeQABG8W4yAGT6fx0Alv-TAADI_6oAARj_wgABaPzYBAGu3NgSAfS20SACOpHMOQKAbMdYAtBMv3QDID60iQ)
 
 ## Reverse
 
 <img src="../images/swatches/brick_to_mint_reverse.png" alt="Brick to mint reversed" width="720">
 
-[Download brick_to_mint_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAmPPQABSK67EAKIrgjABGk9NiAGSjxC8AlrKzDgDIuqQNAWjEhwoBrsl6AAH0z2kIAjrSXCACgNJQOwLQy09TAyC-VGo)
+[Download brick_to_mint_reverse.json](https://raw.githubusercontent.com/WPTK/ADSBx-Altitude-Colors/main/palettes/brick_to_mint_reverse.json) · [Open on the map](https://globe2.adsbexchange.com/?altcoloring=AQAAPrSJABRMv3QAKGzHWABGkcw5AGS20SAAltzYEgDI_NgEARj_wgABaP-qAAGu_5MAAfT6fx0COvFuMgKA5l5AAtDaT0sDIMtBVA)
 
 ## Colors
 
 | Altitude | Forward | Reverse |
 |---:|:---:|:---:|
-| 0 ft | `#be546a` | `#98f3d0` |
-| 1,000 ft | `#cb4f53` | `#8aebb1` |
-| 2,000 ft | `#d2503b` | `#8ae08c` |
-| 3,500 ft | `#d25c20` | `#93d362` |
-| 5,000 ft | `#cf6908` | `#a3c42f` |
-| 7,500 ft | `#c97a00` | `#b2b30e` |
-| 10,000 ft | `#c4870a` | `#baa40d` |
-| 18,000 ft | `#baa40d` | `#c4870a` |
-| 21,500 ft | `#b2b30e` | `#c97a00` |
-| 25,000 ft | `#a3c42f` | `#cf6908` |
-| 28,500 ft | `#93d362` | `#d25c20` |
-| 32,000 ft | `#8ae08c` | `#d2503b` |
-| 36,000 ft | `#8aebb1` | `#cb4f53` |
-| 40,000 ft | `#98f3d0` | `#be546a` |
+| 0 ft | `#cb4154` | `#3eb489` |
+| 1,000 ft | `#da4f4b` | `#4cbf74` |
+| 2,000 ft | `#e65e40` | `#6cc758` |
+| 3,500 ft | `#f16e32` | `#91cc39` |
+| 5,000 ft | `#fa7f1d` | `#b6d120` |
+| 7,500 ft | `#ff9300` | `#dcd812` |
+| 10,000 ft | `#ffaa00` | `#fcd804` |
+| 14,000 ft | `#ffc200` | `#ffc200` |
+| 18,000 ft | `#fcd804` | `#ffaa00` |
+| 21,500 ft | `#dcd812` | `#ff9300` |
+| 25,000 ft | `#b6d120` | `#fa7f1d` |
+| 28,500 ft | `#91cc39` | `#f16e32` |
+| 32,000 ft | `#6cc758` | `#e65e40` |
+| 36,000 ft | `#4cbf74` | `#da4f4b` |
+| 40,000 ft | `#3eb489` | `#cb4154` |
 
 ## On the map
 
